@@ -5,58 +5,58 @@
 :root{--bg:#f6f5f2;--card:#fff;--ink:#14110f;--muted:#6b6560;--ok:#0f7b3f;--off:#a3560f;--line:#e6e2db}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-header{padding:20px 16px 12px}
-h1{margin:0;font-size:22px}
-.sub{color:var(--muted);font-size:13px;margin-top:4px}
-.wrap{padding:0 16px 32px;max-width:720px;margin:0 auto}
-h2{font-size:15px;color:var(--muted);font-weight:600;margin:22px 0 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
-.card.ok{border-right:4px solid var(--ok)}
-.card.off{border-right:4px solid var(--off)}
-.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.name{font-weight:700;font-size:17px}
-.badge{font-size:12px;padding:3px 9px;border-radius:999px;white-space:nowrap}
+header{padding:22px 20px 6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 36px}
+h1{margin:0;font-size:26px}
+.sub{color:var(--muted);font-size:14px;margin-top:5px}
+.updated{color:var(--muted);font-size:13px;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:inline-block}
+h2{font-size:15px;color:var(--muted);font-weight:600;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card.ok{border-right:5px solid var(--ok)}
+.card.off{border-right:5px solid var(--off)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.name{font-weight:700;font-size:18px}
+.badge{font-size:12px;padding:4px 10px;border-radius:999px;white-space:nowrap}
 .badge.ok{background:#e3f4ea;color:var(--ok)}
 .badge.off{background:#fbeade;color:var(--off)}
-.role{font-size:14px;margin-top:6px;line-height:1.5}
-.meta{font-size:12px;color:var(--muted);margin-top:6px}
-.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.role{font-size:14px;margin-top:8px}
+.meta{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
+.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:8px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
 .tid{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.ttitle{flex:1;font-size:14px}
+.ttitle{flex:1;font-size:15px}
 .tst{font-size:12px;color:var(--ok);font-weight:600}
-footer{color:var(--muted);font-size:12px;padding:0 16px 28px;text-align:center}
+footer{color:var(--muted);font-size:12px;padding:6px 20px 30px;text-align:center;max-width:1120px;margin:0 auto}
+@media (max-width:520px){h1{font-size:22px}.grid{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="wrap"><h1>Kaido Studio</h1>
-<div class="sub">خمسة موظفين — الحالة الحقيقية لكل واحد</div></div></header>
+<div class="sub">خمسة موظفين — الحالة الحقيقية لكل واحد</div>
+<div class="updated">آخر تحديث: 2026-12-11 16:18 (توقيت القاهرة)</div></div></header>
 <div class="wrap">
 <h2>الفريق</h2>
-<div class="card ok">
+<div class="grid"><div class="card ok">
       <div class="top"><span class="name">Gemini</span><span class="badge ok">شغال</span></div>
       <div class="role">محلل الأرقام والسكريبت</div>
-      <div class="meta">gemini_local</div>
-    </div><div class="card off">
-      <div class="top"><span class="name">ChatGPT</span><span class="badge off">موقوف</span></div>
-      <div class="role">موقوف: مفيش أداة مجانية بحساب ChatGPT</div>
-      <div class="meta">process</div>
-    </div><div class="card off">
-      <div class="top"><span class="name">Muse</span><span class="badge off">موقوف</span></div>
-      <div class="role">موقوف: ميوز ملهاش API ولا CLI</div>
-      <div class="meta">process</div>
-    </div><div class="card off">
-      <div class="top"><span class="name">Instinct</span><span class="badge off">موقوف</span></div>
-      <div class="role">شغال من قنوات Instinct نفسها</div>
-      <div class="meta">process</div>
+      <div class="meta">Gemini CLI · موديل gemini-3.5-flash-lite · شغال فعلاً</div>
+    </div><div class="card ok">
+      <div class="top"><span class="name">Instinct</span><span class="badge ok">شغال</span></div>
+      <div class="role">مدير المنصة</div>
+      <div class="meta">شغال من قنوات Instinct نفسها — مش جوّه Paperclip</div>
     </div><div class="card off">
       <div class="top"><span class="name">Claude</span><span class="badge off">موقوف</span></div>
-      <div class="role">موقوف: Claude Code محتاج خطة مدفوعة</div>
-      <div class="meta">process</div>
-    </div>
+      <div class="role">موظف كلود</div>
+      <div class="meta">موقوف: Claude Code محتاج خطة مدفوعة</div>
+    </div><div class="card off">
+      <div class="top"><span class="name">ChatGPT</span><span class="badge off">موقوف</span></div>
+      <div class="role">موظف شات جي بي تي</div>
+      <div class="meta">موقوف: مفيش أداة مجانية بحساب ChatGPT</div>
+    </div><div class="card off">
+      <div class="top"><span class="name">Muse</span><span class="badge off">موقوف</span></div>
+      <div class="role">موظف ميوز</div>
+      <div class="meta">موقوف: ميوز ملهاش API ولا CLI</div>
+    </div></div>
 <h2>آخر المهام</h2>
-<div class="task"><span class="tid">KAI-1</span>
-      <span class="ttitle">اكتب ٣ عناوين لحلقة يوتيوب عن تنظيم الوقت</span>
-      <span class="tst">خلص</span></div><div class="task"><span class="tid">KAI-2</span>
-      <span class="ttitle">اكتب ٣ عناوين قصيرة لحلقة يوتيوب عن تنظيم الوقت</span>
-      <span class="tst">خلص</span></div>
+<div class="task"><span class="tid">KAI-1</span><span class="ttitle">اكتب ٣ عناوين لحلقة يوتيوب عن تنظيم الوقت</span><span class="tst">خلص</span></div><div class="task"><span class="tid">KAI-2</span><span class="ttitle">اكتب ٣ عناوين قصيرة لحلقة يوتيوب عن تنظيم الوقت</span><span class="tst">خلص</span></div>
 </div>
-<footer>الصفحة دي نسخة ثابتة من لوحة الشركة، بتتحدث من بيانات الشركة.</footer>
+<footer>نسخة ثابتة من لوحة الشركة — بتتحدث لما أعيد توليدها من بيانات الشركة.</footer>
 </body></html>
